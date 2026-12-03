@@ -1,3 +1,4 @@
 student management system
 versions 2.0
 new feature: student registration 
+add student registrations
